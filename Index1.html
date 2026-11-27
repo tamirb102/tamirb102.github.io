@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamir Batbayar - NCAS Student Challenge Career Portfolio</title>
+<style>
+:root{--ink:#1d1d1f;--muted:#5a5a5f;--rule:#c9c9cc;--accent:#1f3a5f}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Charter,"Bitstream Charter","Iowan Old Style",Georgia,serif}
+main{max-width:780px;margin:0 auto;padding:48px 24px 80px}
+header{border-bottom:1px solid var(--rule);padding-bottom:20px;margin-bottom:8px}
+h1{font-size:2.2rem;font-weight:normal;letter-spacing:.02em;margin:0 0 4px;font-variant:small-caps}
+.sub{color:var(--muted);margin:0}
+nav{font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:.85rem;margin:14px 0 0}
+nav a{color:var(--accent);text-decoration:none;margin-right:16px}
+h2{font-size:1.3rem;font-weight:normal;font-variant:small-caps;letter-spacing:.04em;border-bottom:1px solid var(--rule);padding-bottom:4px;margin:44px 0 16px}
+h3{font-size:1.08rem;margin:28px 0 2px}
+.meta{color:var(--muted);font-size:.92rem;margin:0 0 8px}
+.label{font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:12px 0 2px}
+p{margin:0 0 12px}
+sup{font-size:.68em;line-height:0}
+sup a{color:var(--accent);text-decoration:none}
+a{color:var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid #e4e4e6}
+th{font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+td:first-child{width:30%}
+.todo{background:#fff3b0;padding:0 3px}
+ol.refs{font-size:.85rem;padding-left:22px;word-break:break-word}
+ol.refs li{margin-bottom:6px}
+.cv{border:1px solid var(--rule);padding:28px 32px;font-size:.92rem;line-height:1.45}
+.cv-head{text-align:center;margin-bottom:6px}
+.cv-name{font-size:1.6rem;font-variant:small-caps;letter-spacing:.03em}
+.cv-sec{font-variant:small-caps;font-size:1.05rem;border-bottom:1px solid var(--ink);margin:14px 0 6px}
+.cv .row{display:flex;justify-content:space-between;gap:12px}
+.cv ul{margin:2px 0 6px;padding-left:20px}
+.cv p{margin:4px 0}
+footer{margin-top:48px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--rule);padding-top:12px}
+@media print{
+  @page{size:letter;margin:0.6in}
+  body{font-size:11pt}
+  main{padding:0;max-width:none}
+  nav{display:none}
+  h2{margin-top:22pt;break-after:avoid}
+  .exp,tr,.skill{break-inside:avoid}
+  #resume{break-before:page}
+  #resume h2{margin-top:0}
+  .cv{border:none;padding:0}
+  #pathway{break-inside:avoid}
+  a{color:var(--ink);text-decoration:none}
+  .todo{background:none;outline:1px dashed #999}
+}
+@media (max-width:600px){td:first-child{width:auto}.cv{padding:18px}.cv .row{flex-direction:column;gap:0}}
+</style></head>
+<body><main>
+<header>
+  <h1>Tamir Batbayar</h1>
+  <p class="sub">Electrical Engineering, Diablo Valley College &middot; Career Portfolio, NCAS Student Challenge</p>
+  <p class="sub">Albany, CA &middot; <a href="mailto:tamirb464@gmail.com">tamirb464@gmail.com</a></p>
+  <nav><a href="#summary">Summary</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#pathway">Pathway</a><a href="#resume">Resume</a><a href="#references">References</a></nav>
+</header>
+<section id="summary"><h2>Executive Summary</h2>
+<p>I am an electrical engineering student at Diablo Valley College planning to transfer to UC Berkeley's EECS program in Fall 2028. My goal is to become an optical engineer who designs laser communication systems for space missions.</p>
+<p>NASA is moving from radio to laser links to bring more data home from the Moon and beyond. During Artemis II, Orion's laser terminal exchanged 484 gigabytes of data with Earth over about ten days.<sup><a href="#ref-1">1</a></sup> The engineers who build the next generation of these links need to understand both light and electronics, and that is the foundation I am building.</p>
+<p>My coursework so far covers calculus-based physics (mechanics and waves), Calculus II and C++ programming, with a 4.0 GPA in my first semester. Outside class I am teaching myself Python, learning research methods through Stanford Science Small Groups, and completing NASA Community College Aerospace Scholars (NCAS).</p>
+<p>For this portfolio I am building a Python simulator that compares laser and radio links from the Moon and Mars using NASA's published mission numbers. It shows how diffraction sets the width of a beam and why a small laser telescope can outperform a large radio dish.</p>
+<p>These skills matter beyond NASA. AI data centers are turning to optical links because copper connections can no longer keep up.<sup><a href="#ref-2">2</a></sup> I plan to grow from here into NASA and national lab internships, and then a career in space optical communications.</p>
+</section>
+<section id="skills"><h2>Technical Skills</h2><table><tr><th>Skill</th><th>Where I developed it</th><th>NASA / aerospace connection</th></tr><tr class="skill"><td><b>Calculus-based physics: waves and mechanics</b></td><td>Physics 130, DVC</td><td>Waves and diffraction are the physics behind how a laser beam travels from a spacecraft to Earth.</td></tr><tr class="skill"><td><b>Calculus and mathematical modeling</b></td><td>Calculus II (MATH-193), DVC</td><td>Link budgets and beam spreading are modeled with the same algebra, logarithms and series used in calculus.</td></tr><tr class="skill"><td><b>C++ programming</b></td><td>Introduction to C++ (COMSC-110), DVC</td><td>C++ runs on embedded flight and ground hardware, including the microcontroller in my side build.</td></tr><tr class="skill"><td><b>Python programming and data visualization</b></td><td>Self-study (Harvard CS50P) and my link simulator</td><td>NASA engineers use scripts like this to model link performance before hardware is built.</td></tr><tr class="skill"><td><b>Optical link budget analysis</b></td><td>Laser vs. radio link simulator (this portfolio)</td><td>Estimating received signal over distance is the core calculation in planning a laser link.<sup><a href="#ref-3">3</a></sup></td></tr><tr class="skill"><td><b>Research methodology</b></td><td>Stanford Science Small Groups</td><td>Framing a question, reading prior work and designing a test is how technology demonstrations are planned.</td></tr><tr class="skill"><td><b>Technical writing and communication</b></td><td>English Composition (ENGL-C1000), DVC</td><td>Engineers must explain designs and results clearly to teams, reviewers and the public.</td></tr><tr class="skill"><td><b>Version control with Git and GitHub</b></td><td>This portfolio and project code</td><td>Shared code and documentation are tracked with version control on engineering teams.</td></tr></table></section>
+<section id="experience"><h2>Experiences and Projects</h2><div class="exp"><h3>Laser vs. Radio Link Simulator</h3><p class="meta">Independent project &middot; Python &middot; November 2026</p><div class="label">What I did</div><p>I am writing a Python program that estimates how much signal reaches Earth from a spacecraft at lunar and Martian distances, for both a laser link and a radio link. The model uses diffraction to calculate how wide each beam becomes, then how much of that beam a ground telescope or antenna can capture. Inputs come from NASA's published values for its laser communication demonstrations, and the program plots received power and possible data rate against distance. <span class="todo">[Result sentence: add after the simulator runs.]</span></p><div class="label">Alignment to NASA and industry needs</div><p>NASA is developing optical communications to overcome the bandwidth, spectrum, size and power limits of radio, but lasers must be pointed with extreme precision.<sup><a href="#ref-4">4</a></sup> NASA's own comparison shows why: from the Moon, a 10-cm laser antenna at 1550 nm produces a beam about 6 km wide, while a 75-cm Ka-band radio antenna spreads to about 6,400 km.<sup><a href="#ref-3">3</a></sup> This trade-off is the reason demonstrations like Deep Space Optical Communications, which exceeded all of its technical goals, were worth flying.<sup><a href="#ref-5">5</a></sup> Building the simulator is direct practice for the link analysis done at NASA Goddard, the agency's center of excellence for optical communications.<sup><a href="#ref-6">6</a></sup></p></div><div class="exp"><h3>NASA Community College Aerospace Scholars (NCAS)</h3><p class="meta">Scholar &middot; Fall 2026 &ndash; Present</p><div class="label">What I did</div><p>NCAS is a NASA online course for community college students that includes expert lectures, interactive NASA content, knowledge assessments and a final project.<sup><a href="#ref-7">7</a></sup> Through its modules I am studying wave propagation, space communications and the electrical systems that power missions. This career portfolio is my final project, connecting my coursework and independent work to NASA career pathways.</p><div class="label">Alignment to NASA and industry needs</div><p>NCAS is one of the few NASA opportunities made specifically for community college students, and it connects them with NASA experts and aerospace careers.<sup><a href="#ref-8">8</a></sup> Its modules cover space communications, the link that carries every image and data point a mission returns. Laser communication is now moving from demonstrations into missions, including commercial laser terminals planned for Orion on Artemis III.<sup><a href="#ref-9">9</a></sup> NCAS gives me a starting point for that pathway while I am still at community college.</p></div><div class="exp"><h3>Stanford Science Small Groups (SSG)</h3><p class="meta">Participant &middot; Fall 2026 &ndash; Present</p><div class="label">What I did</div><p>In Stanford Science Small Groups I work with a Stanford research mentor to learn how researchers frame questions, study prior work and design experiments. Our topic is the diffraction of ultrasound waves: how a wave spreads after passing through an opening. My role is to learn the research process rather than to produce original results.</p><div class="label">Alignment to NASA and industry needs</div><p>Diffraction is not limited to sound: the same physics sets how far a laser beam spreads between a spacecraft and Earth. That spreading is why pointing accuracy is one of the main challenges of optical communication.<sup><a href="#ref-4">4</a></sup> It also explains why NASA can use small laser telescopes in place of large radio dishes.<sup><a href="#ref-3">3</a></sup> The research habits I am learning prepare me for internships at NASA centers and national labs, where interns join real research teams.</p></div></section>
+<section id="pathway"><h2>NASA Career Pathway Alignment</h2>
+<p>Each step below builds a skill that NASA's optical communications work depends on.</p><table><tr><th>Stage</th><th>Plan</th><th>Why it matters</th></tr><tr><td><b>Now (2026&ndash;2028)</b></td><td>Diablo Valley College: physics, calculus and C++; NCAS; SSG; independent optics projects</td><td>Builds the physics, math and programming base that optical engineering requires.</td></tr><tr><td><b>Summer 2027</b></td><td>Research internships (DOE Community College Internships, NASA internships)</td><td>Hands-on lab experience with working engineers and scientists.</td></tr><tr><td><b>Fall 2028</b></td><td>Transfer to UC Berkeley EECS, focusing on electromagnetics, photonics and communications</td><td>Upper-division theory for designing optical transmitters, receivers and links.</td></tr><tr><td><b>Career</b></td><td>Optical communications engineer: NASA SCaN, NASA Goddard or industry partners</td><td>Designing the laser links that NASA and its commercial partners now fly.<sup><a href="#ref-6">6</a></sup><sup><a href="#ref-10">10</a></sup></td></tr></table></section>
+<section id="resume"><h2>Resume</h2>
+<div class="cv">
+  <div class="cv-head"><div class="cv-name">Tamir Batbayar</div>
+  <div>Albany, CA &nbsp;|&nbsp; tamirb464@gmail.com</div></div>
+  <div class="cv-sec">Education</div>
+  <div class="row"><b>Diablo Valley College (DVC)</b><span>Pleasant Hill, CA</span></div>
+  <div class="row"><i>Intended Major: Electrical Engineering &nbsp;|&nbsp; GPA: 4.0</i><i>Expected Transfer: Fall 2028</i></div>
+  <p><b>Relevant Coursework:</b> Physics 130: Mechanics &amp; Waves (calculus-based), Calculus II (MATH-193), Introduction to C++ (COMSC-110), English Composition (ENGL-C1000)</p>
+  <div class="cv-sec">Projects</div>
+  <div class="row"><span><b>Laser vs. Radio Link Simulator</b> &nbsp;|&nbsp; <i>Python</i></span><span>Nov 2026</span></div>
+  <ul><li>Building a Python model of laser and radio links from the Moon and Mars using NASA mission parameters and diffraction-limited beam spread.</li>
+  <li><span class="todo">[Add result after the simulator runs.]</span></li></ul>
+  <div class="cv-sec">Programs &amp; Experience</div>
+  <div class="row"><span><b>NASA Community College Aerospace Scholars (NCAS)</b> &nbsp;|&nbsp; <i>Scholar</i></span><span>Fall 2026 &ndash; Present</span></div>
+  <ul><li>Completing technical modules on wave propagation, space communications and electrical space systems.</li>
+  <li>Producing a career portfolio that maps coursework and an optical communications project to NASA workforce pathways.</li></ul>
+  <div class="row"><span><b>Stanford Science Small Groups (SSG)</b> &nbsp;|&nbsp; <i>Participant</i></span><span>Fall 2026 &ndash; Present</span></div>
+  <ul><li>Learning structured research methods with a Stanford research mentor.</li>
+  <li>Studying wave diffraction in ultrasound, the same physics that sets how far a laser beam spreads over distance.</li></ul>
+  <div class="row"><span><b>Albany Senior Center</b> &nbsp;|&nbsp; <i>Volunteer</i></span><span>2023 &ndash; 2025</span></div>
+  <ul><li>Contributed 200+ volunteer hours over two years (100 per year), supporting daily center operations and assisting seniors.</li></ul>
+  <div class="cv-sec">Technical Skills</div>
+  <p><b>Programming:</b> C++ (coursework), Python (self-study, Harvard CS50P)<br>
+  <b>Physics:</b> calculus-based mechanics and wave mechanics<br>
+  <b>Tools:</b> VS Code, PlatformIO, Git/GitHub</p>
+</div>
+</section>
+<section id="references"><h2>References</h2><ol class="refs"><li id="ref-1">NASA. (2026). Artemis II optical communications (O2O) results. <a href="https://www.nasa.gov/?p=989518">https://www.nasa.gov/?p=989518</a></li><li id="ref-2">Siemens Digital Industries Software. (2026, February 5). Five key trends of co-packaged optics (CPO) in 2026. <a href="https://blogs.sw.siemens.com/semiconductor-packaging/2026/02/05/five-key-trends-of-co-packaged-optics-cpo-in-2026/">https://blogs.sw.siemens.com/semiconductor-packaging/2026/02/05/five-key-trends-of-co-packaged-optics-cpo-in-2026/</a></li><li id="ref-3">Edwards, B. L. (2024). Optical communications to enhance science &amp; exploration. NASA Technical Reports Server. <a href="https://ntrs.nasa.gov/api/citations/20240012165/downloads/2024%20Optical%20Communications.pdf">https://ntrs.nasa.gov/citations/20240012165</a></li><li id="ref-4">NASA Space Communications and Navigation (SCaN). Optical communications overview. <a href="https://www.nasa.gov/directorates/heo/scan/opticalcommunications/timeline">https://www.nasa.gov/directorates/heo/scan/opticalcommunications/timeline</a></li><li id="ref-5">NASA. NASA's deep space communications demo exceeds project expectations. <a href="https://www.nasa.gov/?p=915981">https://www.nasa.gov/?p=915981</a></li><li id="ref-6">NASA Goddard Space Flight Center, Exploration and Space Communications. About ESC. <a href="https://www.nasa.gov/goddard/esc/about">https://www.nasa.gov/goddard/esc/about</a></li><li id="ref-7">NASA. NASA Community College Aerospace Scholars. <a href="https://www.nasa.gov/stem/murep/projects/ncas.html">https://www.nasa.gov/stem/murep/projects/ncas.html</a></li><li id="ref-8">NASA. NASA revamps challenge linking community college studies to aerospace careers. <a href="https://www.nasa.gov/learning-resources/linking-community-college-studies-to-aerospace-careers/">https://www.nasa.gov/learning-resources/linking-community-college-studies-to-aerospace-careers/</a></li><li id="ref-9">NASA. (2026, July 16). NASA taps SpaceX's Starlink to deliver Artemis III imagery from Orion. <a href="https://nasa.gov/blogs/missions/2026/07/16/nasa-taps-spacexs-starlink-to-deliver-artemis-iii-imagery-from-orion">https://nasa.gov/blogs/missions/2026/07/16/nasa-taps-spacexs-starlink-to-deliver-artemis-iii-imagery-from-orion</a></li><li id="ref-10">NASA. Laser Communications Relay Demonstration (LCRD) overview. <a href="https://www.nasa.gov/?p=61648">https://www.nasa.gov/?p=61648</a></li></ol></section></main></body></html>
